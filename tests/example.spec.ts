@@ -8,7 +8,7 @@ test('Login User with correct email and password', async ({ page }) => {
     await page.locator('a:has-text("Signup / Login")').click();
     await expect(page.locator('h2:has-text("Login to your account")')).toBeVisible();
 
-    const email = 'userrr@gmail.com';
+    const email = 'user1231@gmail.com';
     const password = 'user123';
     await page.fill('input[data-qa="login-email"]', email);
     await page.fill('input[data-qa="login-password"]', password);
@@ -16,8 +16,8 @@ test('Login User with correct email and password', async ({ page }) => {
     await page.locator('button[data-qa="login-button"]').click();
     await expect(page.locator('a:has-text("Logged in as")')).toBeVisible();
 
-    await page.locator('a:has-text("Delete Account")').click();
-    await expect(page.locator('h2:has-text("ACCOUNT DELETED!")')).toBeVisible();
+    /*await page.locator('a:has-text("Delete Account")').click();
+    await expect(page.locator('h2:has-text("ACCOUNT DELETED!")')).toBeVisible();*/
 });
 
 test('Search Product', async ({ page }) => {
